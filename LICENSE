@@ -1,21 +1,16 @@
-MIT License
-
+中级微观经济学 · 微观实验室项目代码非商业许可 1.0
 Copyright (c) 2026 Intermediate Microeconomics Lab contributors
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+一、适用范围
+本许可适用于本项目中权利人有权授权的原创程序代码，包括源代码、脚本和编译后的程序。原创教学内容另依 LICENSE-CONTENT.md 授权。第三方代码和图标保留各自的许可，见 THIRD_PARTY_NOTICES.txt。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+二、非商业使用
+在遵守本许可的条件下，你可以免费为非商业目的使用、复制、运行、研究、修改和分发上述代码，包括在免费的学习与教学活动中使用。分发原版或修改版时，请保留版权声明、本许可全文和项目出处，并标明改动。不得将原项目代码再授权用于商业目的。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+三、商业授权
+本许可不授予商业使用权。凡主要目的为获取商业利益或金钱报酬的使用，包括销售代码或修改版、将其集成到付费软件、收费课程或有偿在线服务中，均须事先通过项目 README 所列联系方式联系维护者 LandricFu，取得权利人的单独书面授权。修改代码、保留署名或免费提供部分功能均不免除此要求。
+
+四、权利与责任
+未明确授予的权利由权利人保留。本许可不限制法律另行允许的使用，也不追溯改变此前版本已授予的权利。违反本许可时，本许可授予的权利终止。程序按现状提供，在法律允许范围内，权利人不提供担保，不承担使用程序造成的损失。
+
+项目出处 https://github.com/LandricFu/hzauSong-intermediate-microeconomics
