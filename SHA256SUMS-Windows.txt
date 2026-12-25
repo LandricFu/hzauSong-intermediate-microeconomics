@@ -1,2 +1,2 @@
-4b2a3c8d0e39d740fcedaf9e84943792827654c8c3b9e4fe48386f39314f8692  CourseMind-4B-Windows-x64-v1.2.0.zip
-57c1aec32b4b369cc947bcdcd81c412d13f5c4993dcd51413fbe5f16fe69a9ad  CourseMind-8B-Windows-x64-v1.2.0.zip
+b1a78a0fae396f8eecec4f83a61022041104aaf4987017916881970e5d8bc74d  CourseMind-4B-Windows-x64-v1.2.0.zip
+61ac45d9fd793688185e4963b17d6101f6ae42204a8596b4cd98af4edb529507  CourseMind-8B-Windows-x64-v1.2.0.zip
