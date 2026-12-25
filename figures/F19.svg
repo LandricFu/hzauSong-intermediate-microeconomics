@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="367.2pt" viewBox="0 0 518.4 367.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-15T00:29:44.690863</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 367.2 
+L 518.4 367.2 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 46.656 304.2252 
+L 233.28 304.2252 
+L 233.28 107.5896 
+L 46.656 107.5896 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m5e5d25614f" d="M 0 0 
+L 0 3 
+" style="stroke: #000000; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5e5d25614f" x="46.656" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="46.656" y="317.059038" transform="rotate(-0 46.656 317.059038)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="77.76" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="77.76" y="317.059038" transform="rotate(-0 77.76 317.059038)">10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="108.864" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="108.864" y="317.059038" transform="rotate(-0 108.864 317.059038)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="139.968" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="139.968" y="317.059038" transform="rotate(-0 139.968 317.059038)">30</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="171.072" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="171.072" y="317.059038" transform="rotate(-0 171.072 317.059038)">40</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="202.176" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="202.176" y="317.059038" transform="rotate(-0 202.176 317.059038)">50</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="233.28" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="233.28" y="317.059038" transform="rotate(-0 233.28 317.059038)">60</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <!-- 全额保费 $P$ -->
+     <g transform="translate(115.518 331.285698)">
+      <text>
+       <tspan x="0" y="-0.625" style="font-size: 10px; font-family: 'Arial Unicode MS'">全</tspan>
+       <tspan x="10" y="-0.625" style="font-size: 10px; font-family: 'Arial Unicode MS'">额</tspan>
+       <tspan x="20" y="-0.625" style="font-size: 10px; font-family: 'Arial Unicode MS'">保</tspan>
+       <tspan x="30" y="-0.625" style="font-size: 10px; font-family: 'Arial Unicode MS'">费</tspan>
+       <tspan x="40" y="-0.625" style="font-size: 10px; font-family: 'Arial Unicode MS'"> </tspan>
+       <tspan x="42.77832" y="-0.625" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'">P</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8">
+      <defs>
+       <path id="m6e20672b3c" d="M 0 0 
+L -3 0 
+" style="stroke: #000000; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#m6e20672b3c" x="46.656" y="290.1798" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="40.156" y="293.346719" transform="rotate(-0 40.156 293.346719)">40</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m6e20672b3c" x="46.656" y="262.089" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="40.156" y="265.255919" transform="rotate(-0 40.156 265.255919)">50</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m6e20672b3c" x="46.656" y="233.9982" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="40.156" y="237.165119" transform="rotate(-0 40.156 237.165119)">60</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m6e20672b3c" x="46.656" y="205.9074" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="40.156" y="209.074319" transform="rotate(-0 40.156 209.074319)">70</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m6e20672b3c" x="46.656" y="177.8166" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="40.156" y="180.983519" transform="rotate(-0 40.156 180.983519)">80</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m6e20672b3c" x="46.656" y="149.7258" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="40.156" y="152.892719" transform="rotate(-0 40.156 152.892719)">90</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m6e20672b3c" x="46.656" y="121.635" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="40.156" y="124.801919" transform="rotate(-0 40.156 124.801919)">100</text>
+     </g>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="19.542344" y="205.9074" transform="rotate(-90 19.542344 205.9074)">确定财富</text>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 46.656 121.635 
+L 233.28 290.1798 
+L 233.28 290.1798 
+" clip-path="url(#p8182e3a784)" style="fill: none; stroke: #0f4d92; stroke-width: 1.65; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 46.656 222.76188 
+L 233.28 222.76188 
+" clip-path="url(#p8182e3a784)" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #7c6ccf; stroke-width: 1.4"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 46.656 304.2252 
+L 46.656 107.5896 
+" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 46.656 304.2252 
+L 233.28 304.2252 
+" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="24.26112" y="85.61647" transform="rotate(-0 24.26112 85.61647)">a</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.3px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="139.968" y="94.5896" transform="rotate(-0 139.968 94.5896)">保险后的确定财富</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_17">
+     <path d="M 128.976 119.0696 
+L 137.176 119.0696 
+L 145.376 119.0696 
+" style="fill: none; stroke: #0f4d92; stroke-width: 1.65; stroke-linecap: square"/>
+    </g>
+    <g id="text_19">
+     <!-- 全保后财富 $100-P$ -->
+     <g transform="translate(151.936 121.9396)">
+      <text>
+       <tspan x="0" y="-0.09375" style="font-size: 8.2px; font-family: 'Arial Unicode MS'">全</tspan>
+       <tspan x="8.1875" y="-0.09375" style="font-size: 8.2px; font-family: 'Arial Unicode MS'">保</tspan>
+       <tspan x="16.375" y="-0.09375" style="font-size: 8.2px; font-family: 'Arial Unicode MS'">后</tspan>
+       <tspan x="24.5625" y="-0.09375" style="font-size: 8.2px; font-family: 'Arial Unicode MS'">财</tspan>
+       <tspan x="32.75" y="-0.09375" style="font-size: 8.2px; font-family: 'Arial Unicode MS'">富</tspan>
+       <tspan x="40.9375" y="-0.09375" style="font-size: 8.2px; font-family: 'Arial Unicode MS'"> </tspan>
+       <tspan x="43.21225" y="-0.09375" style="font-size: 8.2px; font-family: 'DejaVu Sans'">1</tspan>
+       <tspan x="48.421387" y="-0.09375" style="font-size: 8.2px; font-family: 'DejaVu Sans'">0</tspan>
+       <tspan x="53.630524" y="-0.09375" style="font-size: 8.2px; font-family: 'DejaVu Sans'">0</tspan>
+       <tspan x="60.434784" y="-0.09375" style="font-size: 8.2px; font-family: 'DejaVu Sans'">−</tspan>
+       <tspan x="68.890137" y="-0.09375" style="font-style: oblique; font-size: 8.2px; font-family: 'DejaVu Sans'">P</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="line2d_18">
+     <path d="M 128.976 130.861104 
+L 137.176 130.861104 
+L 145.376 130.861104 
+" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #7c6ccf; stroke-width: 1.4"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 8.2px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="151.936" y="133.731104" transform="rotate(-0 151.936 133.731104)">CE=64</text>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 158.6304 222.76188 
+" clip-path="url(#p8182e3a784)" style="fill: none; stroke: #7c6ccf; stroke-width: 1.65; stroke-linecap: square"/>
+    <defs>
+     <path id="mf0ca7cf97a" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: #7c6ccf"/>
+    </defs>
+    <g clip-path="url(#p8182e3a784)">
+     <use xlink:href="#mf0ca7cf97a" x="158.6304" y="222.76188" style="fill: #7c6ccf; stroke: #7c6ccf"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <path d="M 152.4096 217.14372 
+" clip-path="url(#p8182e3a784)" style="fill: none; stroke: #c47c26; stroke-width: 1.65; stroke-linecap: square"/>
+    <defs>
+     <path id="m6ce887c413" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: #c47c26"/>
+    </defs>
+    <g clip-path="url(#p8182e3a784)">
+     <use xlink:href="#m6ce887c413" x="152.4096" y="217.14372" style="fill: #c47c26; stroke: #c47c26"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.1px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #7c6ccf" x="166.6304" y="212.76188" transform="rotate(-0 166.6304 212.76188)">最高保费 36</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.1px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #c47c26" x="101.4096" y="204.14372" transform="rotate(-0 101.4096 204.14372)">报价34</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 300.672 304.2252 
+L 487.296 304.2252 
+L 487.296 107.5896 
+L 300.672 107.5896 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_8">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="319.3344" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="319.3344" y="317.059038" transform="rotate(-0 319.3344 317.059038)">27.5</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="350.4384" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="350.4384" y="317.059038" transform="rotate(-0 350.4384 317.059038)">30.0</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="381.5424" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="381.5424" y="317.059038" transform="rotate(-0 381.5424 317.059038)">32.5</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="412.6464" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="412.6464" y="317.059038" transform="rotate(-0 412.6464 317.059038)">35.0</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="443.7504" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="443.7504" y="317.059038" transform="rotate(-0 443.7504 317.059038)">37.5</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m5e5d25614f" x="474.8544" y="304.2252" style="stroke: #000000; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 8.7px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="474.8544" y="317.059038" transform="rotate(-0 474.8544 317.059038)">40.0</text>
+     </g>
+    </g>
+    <g id="text_29">
+     <!-- 全额保费 $P$ -->
+     <g transform="translate(369.534 331.285698)">
+      <text>
+       <tspan x="0" y="-0.625" style="font-size: 10px; font-family: 'Arial Unicode MS'">全</tspan>
+       <tspan x="10" y="-0.625" style="font-size: 10px; font-family: 'Arial Unicode MS'">额</tspan>
+       <tspan x="20" y="-0.625" style="font-size: 10px; font-family: 'Arial Unicode MS'">保</tspan>
+       <tspan x="30" y="-0.625" style="font-size: 10px; font-family: 'Arial Unicode MS'">费</tspan>
+       <tspan x="40" y="-0.625" style="font-size: 10px; font-family: 'Arial Unicode MS'"> </tspan>
+       <tspan x="42.77832" y="-0.625" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'">P</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="line2d_27">
+    <path d="M 300.672 225.57096 
+L 487.296 225.57096 
+" clip-path="url(#p022bb6d79c)" style="fill: none; stroke: #777777; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 375.3216 225.57096 
+L 425.088 225.57096 
+" clip-path="url(#p022bb6d79c)" style="fill: none; stroke: #0f4d92; stroke-width: 7"/>
+   </g>
+   <g id="line2d_29">
+    <defs>
+     <path id="m5cb5ae0f11" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #0f4d92"/>
+    </defs>
+    <g clip-path="url(#p022bb6d79c)">
+     <use xlink:href="#m5cb5ae0f11" x="375.3216" y="225.57096" style="fill: #0f4d92; stroke: #0f4d92"/>
+    </g>
+   </g>
+   <g id="line2d_30">
+    <defs>
+     <path id="m2ab6c44d64" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #c47c26"/>
+    </defs>
+    <g clip-path="url(#p022bb6d79c)">
+     <use xlink:href="#m2ab6c44d64" x="400.2048" y="225.57096" style="fill: #c47c26; stroke: #c47c26"/>
+    </g>
+   </g>
+   <g id="line2d_31">
+    <g clip-path="url(#p022bb6d79c)">
+     <use xlink:href="#m5cb5ae0f11" x="425.088" y="225.57096" style="fill: #0f4d92; stroke: #0f4d92"/>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 300.672 304.2252 
+L 300.672 107.5896 
+" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 300.672 304.2252 
+L 487.296 304.2252 
+" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="278.27712" y="85.61647" transform="rotate(-0 278.27712 85.61647)">b</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 375.3216 263.568284 
+Q 375.3216 245.569185 375.3216 227.570087 
+" style="fill: none; stroke: #777777; stroke-linecap: round"/>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.5px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="375.3216" y="274.72986" transform="rotate(-0 375.3216 274.72986)">32 赔付</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 400.2048 188.0977 
+Q 400.2048 205.83483 400.2048 223.571959 
+" style="fill: none; stroke: #777777; stroke-linecap: round"/>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.5px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="400.2048" y="182.311128" transform="rotate(-0 400.2048 182.311128)">报价34</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 425.088 263.813652 
+Q 425.088 245.693656 425.088 227.57366 
+" style="fill: none; stroke: #777777; stroke-linecap: round"/>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.5px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="425.088" y="274.72986" transform="rotate(-0 425.088 274.72986)">36 上限</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="393.984" y="131.185872" transform="rotate(-0 393.984 131.185872)">风险中性保险人 交易区间</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 10.3px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="393.984" y="94.5896" transform="rotate(-0 393.984 94.5896)">消费者与风险中性保险人</text>
+   </g>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Arial Unicode MS', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="33.696" y="17.328375" transform="rotate(-0 33.696 17.328375)">F19  最高保费与保险交易区间</text>
+  </g>
+  <g id="text_37">
+   <!-- 沿用两状态风险； $CE=64,\ RP=4$；仅分析全额保险报价 -->
+   <g transform="translate(33.696 35.445)">
+    <text>
+     <tspan x="0" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">沿</tspan>
+     <tspan x="9.296875" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">用</tspan>
+     <tspan x="18.59375" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">两</tspan>
+     <tspan x="27.890625" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">状</tspan>
+     <tspan x="37.1875" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">态</tspan>
+     <tspan x="46.484375" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">风</tspan>
+     <tspan x="55.78125" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">险</tspan>
+     <tspan x="65.078125" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">；</tspan>
+     <tspan x="74.375" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'"> </tspan>
+     <tspan x="149.744182" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">；</tspan>
+     <tspan x="159.041057" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">仅</tspan>
+     <tspan x="168.337932" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">分</tspan>
+     <tspan x="177.634807" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">析</tspan>
+     <tspan x="186.931682" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">全</tspan>
+     <tspan x="196.228557" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">额</tspan>
+     <tspan x="205.525432" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">保</tspan>
+     <tspan x="214.822307" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">险</tspan>
+     <tspan x="224.119182" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">报</tspan>
+     <tspan x="233.416057" y="-0.125" style="font-size: 9.3px; font-family: 'Arial Unicode MS'">价</tspan>
+     <tspan x="76.957977" y="-0.125" style="font-style: oblique; font-size: 9.3px; font-family: 'DejaVu Sans'">C</tspan>
+     <tspan x="83.449448" y="-0.125" style="font-style: oblique; font-size: 9.3px; font-family: 'DejaVu Sans'">E</tspan>
+     <tspan x="120.35096" y="-0.125" style="font-style: oblique; font-size: 9.3px; font-family: 'DejaVu Sans'">R</tspan>
+     <tspan x="126.810661" y="-0.125" style="font-style: oblique; font-size: 9.3px; font-family: 'DejaVu Sans'">P</tspan>
+     <tspan x="91.134805" y="-0.125" style="font-size: 9.3px; font-family: 'DejaVu Sans'">=</tspan>
+     <tspan x="100.735828" y="-0.125" style="font-size: 9.3px; font-family: 'DejaVu Sans'">6</tspan>
+     <tspan x="106.65079" y="-0.125" style="font-size: 9.3px; font-family: 'DejaVu Sans'">4</tspan>
+     <tspan x="112.565753" y="-0.125" style="font-size: 9.3px; font-family: 'DejaVu Sans'">,</tspan>
+     <tspan x="134.228197" y="-0.125" style="font-size: 9.3px; font-family: 'DejaVu Sans'">=</tspan>
+     <tspan x="143.829219" y="-0.125" style="font-size: 9.3px; font-family: 'DejaVu Sans'">4</tspan>
+    </text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8182e3a784">
+   <rect x="46.656" y="107.5896" width="186.624" height="196.6356"/>
+  </clipPath>
+  <clipPath id="p022bb6d79c">
+   <rect x="300.672" y="107.5896" width="186.624" height="196.6356"/>
+  </clipPath>
+ </defs>
+</svg>
