@@ -1,0 +1,21 @@
+{
+  "name": "micro-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "test": "node verify.js && node verify-study.js",
+    "build": "vite build && node pack.js",
+    "notes": "node notes.js"
+  },
+  "dependencies": {
+    "d3-scale": "^4.0.2",
+    "katex": "^0.16.38",
+    "lucide-react": "^0.563.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}
