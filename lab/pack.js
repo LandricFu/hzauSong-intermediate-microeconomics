@@ -12,7 +12,7 @@ page = page.replace(
 )
 const notices = read('../THIRD_PARTY_NOTICES.txt', 'utf8')
 const license = read('../LICENSE', 'utf8')
-const credit = '中级微观经济学 · 微观实验室项目贡献者 | Teaching materials CC BY 4.0 https://creativecommons.org/licenses/by/4.0/'
+const credit = '中级微观经济学 · 微观实验室项目贡献者 | Teaching materials CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/'
 const legal = [credit, license, notices].join('\n').replaceAll('-->', '-- >')
 writeFileSync('../index.html', page.replace('<html', () => '<!--\n' + legal + '\n-->\n<html'))
 console.log('已生成 ../index.html')
