@@ -1,0 +1,733 @@
+.courseLink,
+.study .act,
+.railLink,
+.lessonMeta,
+.mapTitle,
+.routeMap a,
+.routeMap a div,
+.outline a,
+.dayGoal,
+.routeNav,
+.labQuestion,
+.partRow,
+.clock,
+.overviewHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.courseLink,
+.study .act {
+  border-radius: 8px;
+  border: 1px solid #b7cbc3;
+  padding: 8px 14px;
+  line-height: 1.4;
+  font-weight: 550;
+  background: white;
+  justify-content: center;
+}
+.courseLink {
+  background: var(--mint);
+  white-space: nowrap;
+  border-color: transparent;
+}
+.study .act svg,
+.studyRail svg:not(.brand > svg),
+.outline svg,
+.trail svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.study .plain {
+  background: none;
+  border-color: transparent;
+}
+.study .solid {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+.courseLink:hover,
+.study .act:hover,
+.railLink:hover,
+.outline a:hover,
+.routeMap a:hover {
+  background: #e1f1e9;
+}
+.study .solid:hover {
+  background: var(--dark);
+}
+.studyRail .railLink {
+  padding: 10px 12px;
+  color: var(--ink);
+  font-weight: 570;
+  border-radius: 8px;
+}
+.studyRail .railLink.current {
+  color: var(--dark);
+  background: #d6ebe1;
+}
+.studyRail nav {
+  margin-top: 16px;
+  padding-top: 10px;
+  border-top: 1px solid #d4e3dc;
+}
+.studyRail .entry {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+  padding: 8px 4px 8px 16px;
+}
+.studyRail .entry:hover {
+  background: #d7ede3;
+}
+.studyRail .entry svg {
+  width: 11px;
+  height: 11px;
+}
+.studyRail .chapter {
+  gap: 8px;
+  padding: 10px 6px;
+}
+.studyRail .chapter svg {
+  width: 15px;
+}
+.study .toolbar {
+  min-height: 64px;
+}
+.study .trail {
+  font-size: 16px;
+  font-weight: 650;
+}
+.trailDay,
+.lessonMeta {
+  color: var(--weak);
+  font-size: 14px;
+}
+.studyContent {
+  max-width: 1190px;
+  padding-bottom: 50px;
+  overflow-wrap: anywhere;
+}
+.study h1 {
+  font-size: clamp(28px, 2.3vw, 38px);
+  margin: 6px 0;
+}
+.study h2 {
+  font-size: 21px;
+  margin: 0 0 10px;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+.study h3 {
+  font-size: 18px;
+}
+.lessonMeta {
+  margin: 8px 4px 18px;
+  flex-wrap: wrap;
+}
+.overviewHead {
+  justify-content: space-between;
+  padding: 24px 26px;
+  border-radius: 13px;
+  background: #eaf5ef;
+  gap: 24px;
+}
+.overviewHead p,
+.sourceNote,
+.dayGoal span,
+.firstInfo {
+  color: var(--weak);
+}
+.overviewHead .act {
+  flex-shrink: 0;
+  padding: 11px 20px;
+}
+.mapTitle,
+.routeNav,
+.partRow,
+.labQuestion {
+  justify-content: space-between;
+}
+.mapTitle {
+  margin: 28px 0 10px;
+}
+.mapTitle h2 {
+  margin: 0;
+}
+.routeMap {
+  border-block: 1px solid var(--line);
+  margin-bottom: 24px;
+}
+.routeMap a {
+  padding: 13px 12px;
+  color: var(--ink);
+  border-bottom: 1px solid #e8edea;
+}
+.routeMap a:last-child {
+  border: 0;
+}
+.routeMap strong {
+  width: 30%;
+  color: var(--dark);
+}
+.routeMap a div {
+  flex: 1;
+  justify-content: space-around;
+}
+.routeMap a div span {
+  flex: 1;
+  text-align: center;
+}
+.routeMap svg,
+.outline a > svg:last-child {
+  color: #829a8f;
+}
+.study .dayTabs,
+.study .courseTabs {
+  display: flex;
+  gap: 14px;
+  justify-content: flex-start;
+}
+.study .dayTabs button,
+.study .courseTabs a {
+  padding: 12px 14px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.dayTabs button span {
+  font-size: 14px;
+  color: var(--weak);
+}
+.dayGoal {
+  margin: 19px 0;
+}
+.dayGoal strong {
+  display: none;
+}
+.outline a {
+  padding: 13px 8px;
+  gap: 15px;
+  color: var(--ink);
+  border-bottom: 1px solid #e5ede9;
+}
+.outline b {
+  flex: 1;
+  font-size: 16px;
+}
+.outline svg {
+  color: var(--green);
+}
+.outline span {
+  font-variant-numeric: tabular-nums;
+  color: var(--weak);
+  font-size: 14px;
+}
+.sourceNote {
+  margin: 20px 0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.study .courseTabs a {
+  color: #40524b;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.study .courseTabs .on {
+  color: var(--green);
+  border-color: currentColor;
+}
+.study .courseTabs a:hover {
+  background: #f1f7f4;
+}
+.paper,
+.liveText {
+  font-size: 16px;
+  line-height: 1.85;
+  max-width: 880px;
+}
+.paper {
+  margin: 24px 4px;
+}
+.paper p {
+  margin-bottom: 12px;
+}
+.paper .story {
+  font-size: 17px;
+  line-height: 1.95;
+}
+.paper h2:not(:first-child) {
+  margin: 26px 0 12px;
+}
+.notice,
+.labQuestion {
+  margin: 18px 0;
+  padding: 15px 19px;
+  background: #edf6f1;
+  border-radius: 10px;
+}
+.notice strong,
+.notice h3,
+.labQuestion b,
+.labQuestion strong,
+.working b {
+  color: var(--dark);
+}
+.notice p:last-child,
+.labQuestion p {
+  margin-bottom: 0;
+}
+.notice.amber {
+  background: #fff4e8;
+}
+.notice.amber strong {
+  color: #8e410f;
+}
+.wrap {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.study .paper button {
+  white-space: normal;
+  text-align: left;
+}
+.study .paper [aria-pressed='true'] {
+  border-color: var(--green);
+  background: var(--mint);
+  color: var(--dark);
+  box-shadow: inset 0 0 0 0.5px var(--green);
+}
+.study details {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin: 16px 0;
+}
+.study summary {
+  padding: 10px 0;
+  color: var(--dark);
+  font-weight: 600;
+}
+.study details[open] {
+  padding-bottom: 18px;
+}
+.refsStudy {
+  margin: 23px 0 12px;
+}
+.refsStudy button {
+  font-size: 14px;
+}
+.study .theory > .act {
+  width: fit-content;
+  font-size: 14px;
+}
+.working {
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.working li {
+  position: relative;
+  margin: 22px 0 0;
+  padding-left: 42px;
+  counter-increment: step;
+}
+.working li:before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  display: grid;
+  place-items: center;
+  background: var(--mint);
+  color: var(--dark);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-weight: 650;
+  font-size: 14px;
+}
+.working h4 {
+  margin: 0 0 4px;
+  font-size: 17px;
+}
+.working b {
+  margin-left: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.routeNav {
+  margin-top: 26px;
+  border-top: 1px solid var(--line);
+  padding: 19px 0;
+}
+.labQuestion {
+  font-size: 16px;
+  line-height: 1.8;
+  gap: 16px;
+}
+.labQuestion .row {
+  flex-shrink: 0;
+}
+.labQuestion p {
+  margin-top: 6px;
+  font-size: 15px;
+}
+.liveText {
+  margin: 18px 4px;
+}
+.liveText p {
+  margin-top: 4px;
+}
+.stem {
+  font-size: 17px;
+  font-weight: 520;
+  white-space: pre-wrap;
+}
+.fieldGroup {
+  margin: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.fieldGroup .stem {
+  margin: 18px 0 10px;
+}
+.part {
+  padding: 12px 6px;
+  border-bottom: 1px solid #e3ebe6;
+}
+.partRow i {
+  font-style: normal;
+  color: var(--weak);
+  margin-right: 6px;
+}
+.partRow input,
+.study textarea,
+.study select {
+  border: 1px solid #adc2b9;
+  background: white;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+.partRow input {
+  width: 160px;
+  min-width: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.partRow b {
+  font-variant-numeric: tabular-nums;
+}
+.partRow .row {
+  justify-content: flex-end;
+}
+.partRow button {
+  font-size: 15px;
+}
+.part p {
+  color: var(--weak);
+  font-size: 15px;
+  margin: 5px 0 0 21px;
+}
+.part.hit b {
+  color: var(--green);
+}
+.part.miss b,
+.part.miss strong {
+  color: #9a430b;
+}
+.part.miss {
+  background: #fff8f0;
+}
+.firstInfo {
+  font-size: 14px;
+  margin: 12px 0;
+}
+.promptHint {
+  margin-top: 13px;
+}
+.study textarea {
+  width: 100%;
+  display: block;
+  resize: vertical;
+  min-height: 100px;
+}
+.recall,
+.examItem,
+.issue {
+  border-top: 1px solid var(--line);
+  padding: 18px 0;
+}
+.examItem {
+  margin: 22px 0 0;
+  padding: 18px 0 0;
+  scroll-margin: 20px;
+}
+.examItem .fieldGroup {
+  border: 0;
+  margin: 0;
+}
+.examItem h3,
+.examItem .stem {
+  margin: 5px 0;
+}
+.repair {
+  padding: 14px 0;
+  color: var(--weak);
+}
+.repair a {
+  width: fit-content;
+}
+.exam > button,
+.exam > .row {
+  margin-top: 22px;
+}
+.clock {
+  position: sticky;
+  top: 4px;
+  padding: 10px 14px;
+  z-index: 4;
+  background: #e9f5ee;
+  border-radius: 9px;
+  font-size: 14px;
+  color: var(--dark);
+}
+.issue .act {
+  font-size: 14px;
+}
+@media (max-width: 1140px) {
+  .courseLink {
+    font-size: 14px;
+    padding: 7px 9px;
+    gap: 6px;
+  }
+  .study .courseTabs,
+  .study .dayTabs {
+    gap: 4px;
+  }
+  .study .dayTabs button,
+  .study .courseTabs a {
+    padding: 12px 9px;
+    font-size: 15px;
+  }
+  .dayTabs button span {
+    display: none;
+  }
+  .dayGoal strong {
+    display: block;
+  }
+  .dayGoal {
+    align-items: start;
+    flex-direction: column;
+    gap: 3px;
+  }
+}
+@media (max-width: 760px) {
+  .courseLink svg,
+  .trailDay,
+  .mapTitle small,
+  .outline small,
+  .study .courseTabs a svg {
+    display: none;
+  }
+  .courseLink {
+    font-size: 13px;
+    padding: 6px 8px;
+  }
+  .study .toolbar {
+    gap: 5px;
+    min-height: 54px;
+  }
+  .study .toolbar .act,
+  .study .trail {
+    font-size: 14px;
+    gap: 4px;
+    padding: 6px;
+  }
+  .study .toolbar .act svg {
+    width: 16px;
+  }
+  .study .intro {
+    margin: 14px 0 3px;
+  }
+  .study h1 {
+    font-size: 25px;
+  }
+  .study h2 {
+    font-size: 19px;
+  }
+  .overviewHead,
+  .labQuestion,
+  .partRow {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .overviewHead,
+  .labQuestion,
+  .notice {
+    padding: 15px;
+  }
+  .mapTitle {
+    margin: 21px 0 8px;
+  }
+  .routeMap a {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px;
+    padding: 10px 3px;
+  }
+  .routeMap a div {
+    grid-row: 2;
+    font-size: 13px;
+    justify-content: start;
+    gap: 5px;
+  }
+  .routeMap a div span {
+    flex: initial;
+  }
+  .routeMap strong {
+    width: auto;
+  }
+  .routeMap a > svg {
+    grid-row: 1/3;
+    grid-column: 2;
+  }
+  .study .dayTabs,
+  .study .courseTabs {
+    display: flex;
+    gap: 0;
+    justify-content: space-between;
+  }
+  .study .dayTabs button {
+    padding: 10px 13px;
+    font-size: 16px;
+  }
+  .study .courseTabs a {
+    font-size: clamp(12px, 3.5vw, 15px);
+    padding: 12px 2px;
+    white-space: nowrap;
+  }
+  .study .lessonMeta {
+    margin: 5px 0 9px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .outline a {
+    gap: 8px;
+    padding: 11px 0;
+  }
+  .outline b {
+    font-size: 15px;
+  }
+  .outline span {
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .paper,
+  .liveText {
+    margin: 17px 0;
+    font-size: 16px;
+  }
+  .paper .story,
+  .stem {
+    font-size: 16px;
+  }
+  .working li {
+    padding-left: 32px;
+  }
+  .working li:before {
+    height: 23px;
+    width: 23px;
+  }
+  .working h4 {
+    font-size: 16px;
+  }
+  .partRow input {
+    width: 100%;
+    text-align: left;
+  }
+  .partRow .row {
+    justify-content: flex-start;
+  }
+  .study .part {
+    padding: 12px 3px;
+  }
+  .part p {
+    margin-left: 0;
+  }
+}
+@media (max-width: 405px) {
+  .study .toolbar .act svg,
+  .app:not(:has(.study)) .toolbar .crumb {
+    display: none;
+  }
+  .study .toolbar .act {
+    font-size: 13px;
+  }
+  .study .trail {
+    padding: 0;
+  }
+}
+
+.study .how {
+  font-size: 15px;
+  line-height: 1.85;
+  border: 0;
+  margin: 6px 0;
+  color: var(--weak);
+}
+.study .how p {
+  margin: 6px 0 12px;
+}
+.study .how summary {
+  padding: 6px 2px;
+}
+.study .prior {
+  margin-top: 20px;
+}
+.study .act:focus-visible,
+.studyRail a:focus-visible {
+  outline: 2px solid var(--green);
+}
+@media (max-width: 360px) {
+  .app .toolbar:has(.courseLink) {
+    gap: 3px;
+    padding-inline: 6px;
+  }
+  .courseLink {
+    padding: 5px;
+  }
+}
+
+.stepAsk {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3px 12px;
+}
+.stepAsk {
+  justify-content: space-between;
+}
+@media (max-width: 470px) {
+  .study .toolbar .act svg {
+    display: none;
+  }
+  .study .toolbar .act,
+  .study .trail {
+    font-size: 13px;
+    padding-inline: 3px;
+  }
+}
+@media (max-width: 360px) {
+  .study .toolbar {
+    padding-inline: 6px;
+    gap: 2px;
+  }
+  .study .trail,
+  .study .toolbar .act {
+    font-size: 12px;
+  }
+}
