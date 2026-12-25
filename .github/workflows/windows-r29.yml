@@ -1,0 +1,50 @@
+name: CourseMind Windows R29
+on:
+  push:
+    branches: [windows-r29-check]
+permissions:
+  contents: read
+jobs:
+  student:
+    name: Test ${{ matrix.size }}B on Windows x64
+    runs-on: windows-2025
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        size: [4, 8]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install from release ZIP, verify local LoRA and restart offline
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $false
+          $name = "CourseMind-${{ matrix.size }}B-Windows-x64-v1.2.0"
+          $hash = (Get-FileHash "$name.zip" -Algorithm SHA256).Hash.ToLower()
+          if (-not ((Get-Content SHA256SUMS-Windows.txt) -contains "$hash  $name.zip")) { throw "ZIP hash mismatch" }
+          Write-Host "ZIP sha256 $hash"
+          $folder = Join-Path $env:RUNNER_TEMP '学生 测试'
+          Expand-Archive -LiteralPath "$name.zip" -DestinationPath $folder
+          Set-Location (Join-Path $folder $name)
+          $env:LOCALAPPDATA = Join-Path $folder 'Local Data'
+          $env:PYTHONUTF8 = '1'
+          [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
+          $OutputEncoding = [Console]::OutputEncoding
+          if (Test-Path "$env:LOCALAPPDATA\CourseMind") { throw "Not a clean install" }
+          & .\CourseMind.cmd --install-only
+          if ($LASTEXITCODE -ne 0) { throw "Fresh install failed" }
+          $env:HTTP_PROXY = $env:HTTPS_PROXY = $env:ALL_PROXY = 'http://127.0.0.1:1'
+          $env:NO_PROXY = '127.0.0.1,localhost'
+          $replies = @('/模型','/查 替代效应','D03 请用一句中文说明为什么内点最优要求每元边际效用相等。','/来源','如果不相等呢？请用一句中文解释。','/预算 100 20 10','/清空','/来源','/退出') | & .\CourseMind.cmd --offline
+          $status = $LASTEXITCODE
+          $replies | Write-Host
+          $result = $replies -join "`n"
+          if ($status -ne 0 -or $result -notmatch 'LoRA 48/48' -or $result -notmatch 'notes/03-demand.md#d03' -or $result -notmatch 'S02' -or $result -notmatch '\(2\.5, 5\)' -or $result -notmatch '当前未选中讲义' -or [regex]::Matches($result, '助教 › [^\r\n]*[\u4e00-\u9fff]').Count -lt 2) { throw 'Multi-turn test failed' }
+          $cold = & .\CourseMind.cmd --offline --ask "D01 收入100元，商品单价20元，只买这种商品，最多能买几件？请直接用阿拉伯数字和中文回答。"
+          $status = $LASTEXITCODE
+          $cold | Write-Host
+          if ($status -ne 0 -or ($cold -join "`n") -notmatch 'LoRA 48/48' -or ($cold -join "`n") -notmatch '助教 › (?s:.*)(5|五)') { throw 'Offline restart failed' }
+          Write-Host 'PASS clean install, active LoRA, generated answers, notes lookup, budget, offline restart'
