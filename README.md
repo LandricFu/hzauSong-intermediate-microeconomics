@@ -1,2 +1,97 @@
-# intermediate-microeconomics
-中级微观经济学中文自学资料，含 15 章讲义、90 个互动模型、图解、自编练习和 CourseMind 学习助手指南。互动实验支持离线使用。
+# 中级微观经济学 · 微观实验室
+
+从一份午餐到一家企业的定价，用图形、推导和练习学懂消费者选择与厂商决策。
+
+**[读第一章](notes/01-tools.md) · [做入门例题](practice/basics.md) · [下载打印卷](practice/problems.pdf) · [用 CourseMind 查讲义](coursemind/README.md)**
+
+## 先试一个问题
+
+你有 100 元，两种商品单价都是 10 元，偏好为 $u(x,y)=\sqrt{xy}$。原来各买 5 件。现在只有第一种商品涨到 20 元，第二种也要少买吗？
+
+1. 在 GitHub 仓库首页选择 **Code → Download ZIP**。解压后，用浏览器打开最外层的 **`index.html`**。无需安装软件包、注册账号或配置密钥。
+2. 在左侧目录搜索 **D03**，点击「效用最大化」。点「重置」，只把「商品 1 价格」从 10 调到 20，观察橙色预算线和绿色最优点。
+3. 点「公式推导」检查每种商品花了多少钱，再用「随堂自测」检验自己的判断。只想读文字可以直接看 [D03 的分步推导](notes/03-demand.md#d03)。
+
+<details>
+<summary>展开答案</summary>
+
+新组合是 $(2.5,5)$。等权柯布–道格拉斯偏好让两种商品各占一半预算。第一种单价翻倍，50 元只能买 2.5 件。第二种单价没变，50 元仍能买 5 件。回代得到 $20\times2.5+10\times5=100$。
+
+如果把效用改成 $\min\{x,y\}$，两种数量还会这样变化吗？试着用[完全互补的拐点](notes/03-demand.md#d04)重算一次。
+
+</details>
+
+![D03 效用最大化实验。初始预算线与无差异曲线在 (5, 5) 相切，右边可以调价格和收入。](figures/lab.png)
+
+## 按自己的进度学
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 第一次自学 | 依次读数学基础、偏好、消费者选择，配合 [14 道入门例题](practice/basics.md)。每题先写一行，再展开解析。 |
+| 有人带着练 | 打开 `index.html`，点「分步学习」。三个单元共 37 节主题课和 7 组训练，可以分次完成。先预测图形，再做带练、独立练习和复测。 |
+| 查公式或画图 | 在下面找章节，或在实验室按编号、中文名、英文术语搜索 90 个模型。每节有推导、默认算例和一道自测。 |
+| 练完整题目 | [A、B、C 三套自编综合练习](practice/problems.md) 共 87 题，做完再看[参考解析](practice/solutions.md)。纸笔练习可分别下载 [试题 PDF](practice/problems.pdf) 和 [解析 PDF](practice/solutions.pdf)。 |
+| 查错因或追问某一步 | 查看[学习助手用法](coursemind/README.md)。可以离线搜索讲义，也可以让已有的对话助手按本项目的讲解规则辅导。 |
+
+## 讲义目录
+
+每节标题前的编号也是实验室的搜索词。图解穿插在对应小节，点击图片可单独查看。章节按本项目的学习顺序编号。
+
+| 章 | 讲义 | 可以先试的实验 |
+| --- | --- | --- |
+| 01 | [数学基础](notes/01-tools.md) | [M02](notes/01-tools.md#m02)　产能有限时，导数为零的点还可行吗？ |
+| 02 | [偏好与效用](notes/02-preferences.md) | [P03](notes/02-preferences.md#p03)　愿意拿多少商品 2 换一件商品 1？ |
+| 03 | [消费者选择](notes/03-demand.md) | [D04](notes/03-demand.md#d04)　什么时候要找角点或拐点？ |
+| 04 | [收入效应与替代效应](notes/04-substitution.md) | [S06](notes/04-substitution.md#s06)　保持原效用和买回原组合，哪个更贵？ |
+| 05 | [显示偏好](notes/05-revealed.md) | [R01](notes/05-revealed.md#r01)　两次选择是否互相矛盾？ |
+| 06 | [禀赋与劳动供给](notes/06-endowment.md) | [E03](notes/06-endowment.md#e03)　涨薪会让人多工作吗？ |
+| 07 | [跨期选择](notes/07-time.md) | [T01](notes/07-time.md#t01)　利率怎样改变消费机会？ |
+| 08 | [不确定性与风险](notes/08-risk.md) | [U03](notes/08-risk.md#u03)　为消除风险最多愿意付多少？ |
+| 09 | [消费者福利](notes/09-welfare.md) | [W03](notes/09-welfare.md#w03)　CV 和 EV 为什么不同？ |
+| 10 | [市场需求与弹性](notes/10-elasticity.md) | [A02](notes/10-elasticity.md#a02)　降价会增加总收益吗？ |
+| 11 | [生产技术](notes/11-production.md) | [F02](notes/11-production.md#f02)　边际产量递减和规模报酬递增能同时出现吗？ |
+| 12 | [成本最小化](notes/12-cost.md) | [C01](notes/12-cost.md#c01)　工资上涨后，怎样调整投入？ |
+| 13 | [利润最大化](notes/13-profit.md) | [B01](notes/13-profit.md#b01)　怎样给自己的时间计价？ |
+| 14 | [厂商与行业供给](notes/14-supply.md) | [Q01](notes/14-supply.md#q01)　企业亏损了，为什么还要开工？ |
+| 15 | [垄断与定价](notes/15-monopoly.md) | [N06](notes/15-monopoly.md#n06)　运输费怎样限制两地价差？ |
+
+**读题时先核对条件。** 讲义算例使用自由实验的默认值。图解、分步练习和综合卷会换数据。例如 S02 和 S03 自由实验中第二种商品单价为 2.5，分步练习中为 1。MRS 和 TRS 一般用正的放弃量表示，曲线斜率另带负号。福利题先确认按损失还是增益记正。
+
+**学习进度保存在本机。** 浏览器会在允许时保存收藏、作答和错题。切换浏览器、移动文件、使用隐私窗口或清除站点数据，都可能使进度不可见。共用设备上请勿在复述框填写私人信息。GitHub 文件预览只展示 HTML 源码，互动时请用下载包根目录的 `index.html`。
+
+## 参与维护
+
+发现错误时，欢迎在 Issue 中写明章节或实验编号、输入参数、实际结果和你的推导。新增练习请附题设、答案、推导与适用条件。请只提交可公开的原创或已获授权材料，避免上传课堂录音、课件截图和个人信息。
+
+<details>
+<summary>源码结构与本地构建</summary>
+
+| 路径 | 内容 |
+| --- | --- |
+| [notes/](notes/) | 15 章 Markdown 讲义，含中英文术语、推导、算例与折叠自测 |
+| [figures/](figures/) | 28 张 SVG 图解及实验室预览图 |
+| [practice/](practice/) | 入门例题、三套综合练习和单独的解析 |
+| [lab/](lab/) | React 实验室、计算模型、分步练习、自动测试与构建脚本 |
+| [coursemind/](coursemind/) | 公开版教学规则和 Python 本地检索工具 |
+
+仅修改程序或重新生成讲义时需要 Node.js 22.12+ 和 npm。先在仓库根目录进入 `lab`。首次安装依赖通常需要联网。
+
+```bash
+cd lab
+npm ci
+npm test
+npm run notes
+npm run build
+```
+
+开发预览可用 `npm run dev`。修改术语或推导请编辑 [lab/src/notes/](lab/src/notes/)，修改章节引导与图解对应关系请编辑 [lab/notes.js](lab/notes.js)。`npm run notes` 会重写 `notes/` 下的分章讲义。`npm run build` 会重写根目录的离线页面。`lab/index.html` 是开发入口。
+
+</details>
+
+## 来源与许可
+
+这套中文自学资料由个人学习笔记和自编实验整理而来，部分内容经 AI 辅助编写。练习和解析供自学核对，不代表任何学校的试题、考试范围或评分标准。公开版不含课堂原始资料、私有问答库或模型权重。
+
+- 项目代码使用 [MIT 许可](LICENSE)。
+- 原创讲义、图解、题目及解析使用 [CC BY 4.0](LICENSE-CONTENT.md)。转载和改编时请注明出处、保留许可链接并标明改动。
+- 第三方程序与图标沿用[各自的许可](THIRD_PARTY_NOTICES.txt)。

@@ -1,0 +1,33 @@
+# Local development
+node_modules/
+.build/
+dist/
+.vite/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+
+# Local study files and model data
+private/
+recordings/
+*.mp4
+*.m4a
+*.mov
+*.sqlite*
+*.safetensors
+*.gguf
+*.jsonl
+*.zip
+课件/
+课程回放/
+课程知识库/
+models/
+adapters/
+datasets/
