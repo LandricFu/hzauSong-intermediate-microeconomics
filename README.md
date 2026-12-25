@@ -18,9 +18,19 @@
 
 ## 下载本地微调模型
 
+### Windows x64（Intel / AMD）
+
+**[Windows 4B](https://github.com/LandricFu/hzauSong-intermediate-microeconomics/releases/download/v1.2.0/CourseMind-4B-Windows-x64-v1.2.0.zip) · [Windows 8B](https://github.com/LandricFu/hzauSong-intermediate-microeconomics/releases/download/v1.2.0/CourseMind-8B-Windows-x64-v1.2.0.zip)** · [安装与排错](WINDOWS.md) · [发布页](https://github.com/LandricFu/hzauSong-intermediate-microeconomics/releases/tag/v1.2.0) · [SHA-256 校验值](https://github.com/LandricFu/hzauSong-intermediate-microeconomics/releases/download/v1.2.0/SHA256SUMS-Windows.txt)
+
+建议先用 4B。下载后选择「全部解压」，进入解压后的文件夹，双击 `CourseMind.cmd`。第一次需要联网下载运行环境（约 39 MB）和对应的底座（4B 约 2.50 GB，8B 约 5.03 GB）。不需要预装 Python 或独立显卡。建议 16 GB 内存，4B 预留 7 GB 磁盘空间，8B 预留 10 GB。
+
+看到「LoRA 48/48 · scale=1 · CPU」和「你 ›」后，可以问「D03 为什么内点最优要求每元边际效用相等？」。输入 `/来源` 查看讲义位置，输入 `/退出` 结束。安装后可断网双击同一个文件启动。
+
+### Apple 芯片 Mac
+
 **[下载 4B 版](https://github.com/LandricFu/hzauSong-intermediate-microeconomics/releases/download/v1.1.0/CourseMind-4B-Mac-v1.1.0.zip) · [下载 8B 版](https://github.com/LandricFu/hzauSong-intermediate-microeconomics/releases/download/v1.1.0/CourseMind-8B-Mac-v1.1.0.zip) · [安装与排错](LOCAL-MODELS.md) · [发布页与校验值](https://github.com/LandricFu/hzauSong-intermediate-microeconomics/releases/tag/v1.1.0)**
 
-仅适用于 **Apple 芯片 Mac**，安装脚本要求 macOS 15 或更高版本。建议从 4B 开始。上面的内存建议仅供选型，实测机器为 32 GB Apple 芯片 Mac，macOS 27.4。未在 8 GB、16 GB 或 24 GB 机器上验证。系统内存紧张时会自动停止，请先退出其他高负载程序，一次只运行一个版本。
+Mac 版仅适用于 **Apple 芯片 Mac**，安装脚本要求 macOS 15 或更高版本。建议从 4B 开始。上面的内存建议仅供选型，实测机器为 32 GB Apple 芯片 Mac，macOS 27.4。未在 8 GB、16 GB 或 24 GB 机器上验证。系统内存紧张时会自动停止，请先退出其他高负载程序，一次只运行一个版本。
 
 1. 任选一个安装包，解压后双击 `CourseMind.command`。仓库的 Code → Download ZIP 仅包含学习资料与实验室，安装本地模型请用上方链接。
 2. ZIP 内含 R29 微调适配器、运行脚本及公开讲义节选。首次联网自动安装独立环境并从 Hugging Face 下载对应的 Qwen 底座（4B 约 2.28 GB，8B 约 4.62 GB）。后续可离线启动。网络中断可重新打开以续传。
