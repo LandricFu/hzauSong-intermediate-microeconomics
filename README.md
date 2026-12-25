@@ -16,6 +16,18 @@
 
 **[读第一章](notes/01-tools.md) · [做入门例题](practice/basics.md) · [下载打印卷](practice/problems.pdf) · [用 CourseMind 查讲义](coursemind/README.md)**
 
+## 下载本地微调模型
+
+**[下载 4B 版](https://github.com/LandricFu/hzauSong-intermediate-microeconomics/releases/download/v1.1.0/CourseMind-4B-Mac-v1.1.0.zip) · [下载 8B 版](https://github.com/LandricFu/hzauSong-intermediate-microeconomics/releases/download/v1.1.0/CourseMind-8B-Mac-v1.1.0.zip) · [安装与排错](LOCAL-MODELS.md) · [发布页与校验值](https://github.com/LandricFu/hzauSong-intermediate-microeconomics/releases/tag/v1.1.0)**
+
+仅适用于 **Apple 芯片 Mac**，安装脚本要求 macOS 15 或更高版本。建议从 4B 开始。上面的内存建议仅供选型，实测机器为 32 GB Apple 芯片 Mac，macOS 27.4。未在 8 GB、16 GB 或 24 GB 机器上验证。系统内存紧张时会自动停止，请先退出其他高负载程序，一次只运行一个版本。
+
+1. 任选一个安装包，解压后双击 `CourseMind.command`。仓库的 Code → Download ZIP 仅包含学习资料与实验室，安装本地模型请用上方链接。
+2. ZIP 内含 R29 微调适配器、运行脚本及公开讲义节选。首次联网自动安装独立环境并从 Hugging Face 下载对应的 Qwen 底座（4B 约 2.28 GB，8B 约 4.62 GB）。后续可离线启动。网络中断可重新打开以续传。
+3. 看到「LoRA 48/48 · 已禁网」后输入「D03 为什么内点最优要求每元边际效用相等？」。输入 `/预算 100 20 10` 可用程序独立验算，输入 `/退出` 结束。模型可能算错，请对照讲义。
+
+不安装模型也可以直接[打开在线实验室](https://landricfu.github.io/hzauSong-intermediate-microeconomics/)或阅读讲义。学生版不含课堂原始文件、私人索引或训练数据。
+
 ## 先试一个问题
 
 你有 100 元，两种商品单价都是 10 元，偏好为 $u(x,y)=\sqrt{xy}$。原来各买 5 件。现在只有第一种商品涨到 20 元，第二种也要少买吗？
@@ -107,4 +119,5 @@ npm run build
 - 本项目原创代码采用[项目代码非商业许可](LICENSE)，允许非商业学习、修改与分享。
 - 原创讲义、图解、题目及解析采用 [CC BY-NC 4.0](LICENSE-CONTENT.md)。分享时请署名、注明出处、附许可链接并标明改动。
 - 如需将原创代码或学习资料用于商业用途，请通过上方邮箱联系仓库维护者 LandricFu，事先取得书面授权。
+- 发布包中本项目有权授权的新增 LoRA 参数也适用非商业条款，商用须事先取得书面授权。Qwen 底座沿用 Apache-2.0 许可。
 - 第三方程序与图标沿用[各自的许可](THIRD_PARTY_NOTICES.txt)。
